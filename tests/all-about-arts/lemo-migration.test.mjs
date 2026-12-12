@@ -12,12 +12,12 @@ test('pinned Lemo production source is portable and every retained byte matches 
   const file=path.join(root,'provenance/lemo-snapshot.json');
   assert.ok(await fs.access(file).then(()=>true,()=>false),'upstream production source has not been migrated');
   const manifest=JSON.parse(await fs.readFile(file,'utf8'));
-  assert.equal(manifest.source.commit,'00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4');
+  assert.equal(manifest.source.commit,'439b98af08b04400f8fd8a8dd19cd773c0c96532');
   assert.equal(manifest.schemaVersion,2);
-  assert.equal(manifest.files.length,3922);
+  assert.equal(manifest.files.length,3930);
   assert.equal(manifest.excluded.length,20);
-  assert.equal(manifest.source.totalFiles,3942);
-  assert.equal(manifest.source.totalBytes,142508570);
+  assert.equal(manifest.source.totalFiles,3950);
+  assert.equal(manifest.source.totalBytes,142713610);
   for(const f of manifest.excluded){
     assert.ok(excludedSource(f.sourcePath));
     await assert.rejects(fs.access(path.join(root,'vendor/lemo-opuscar',f.path)));

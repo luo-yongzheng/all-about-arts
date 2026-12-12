@@ -111,3 +111,12 @@
 - **导入脚本**：新增 `--replace <checkout>`。先校验现有快照，导入失败时恢复旧包与生成文件。本次因上述换行问题，改为把旧包移到临时目录后全新导入；旧内容仍在 Git 历史中。
 - **Skill 指南**：吸收上游的新规则：FFmpeg 7+（`lemo doctor` 会检查）、地图规则（DIRECTOR.md §13）、屏幕文字语言跟随影片、烧录字幕的 SRT 命名、`LEMO_FETCH=0` 避免采样库自动下载，以及图像生成风格的检查流程。
 - **验证**：`migrate-lemo.mjs --verify` 显示 3,922 个文件的大小与 SHA-256 全部匹配。完整 `npm test` 共 **109 项，全部通过**（集成测试也在其中），包括 99 套风格的初始化、搜索和曾用名检索，以及新增的 2.0 许可与排除检查。`lemo doctor` 全部通过。用新风格 chalkboard 执行 `lemo init` 和 `lemo still` 已出图。没有重建 40 个新示例影片，没有调用图像生成，也没有做听觉评审。
+
+## 2026-12-12 更新至 `439b98a`
+
+上游 main 自 `00a7f9e` 起新增 5 个提交（2026-11-20 至 11-26），这次用 `migrate-lemo.mjs --replace` 更新：先校验旧快照（在 `.gitattributes` 修复后已能逐字节通过），再导入新的干净检出。上游跟踪文件 3,950 个，保留 3,930 个，排除 20 个，保留字节 142,523,565。风格仍是 99 套，目录只有来源提交号变化。
+
+- **许可措辞**：版权自 2026-11-23 起由 SecondFirst Pty Ltd（以 LemoLab 名义经营）持有并授权，署名写法不变；只授权其持有或有权授权的部分。六段 TTS 旁白、Clawd 以及影片中重现的第三方作品，即使留在完整影片里也不在授权范围内，旧版“可整片分享”的说法已撤回。商业许可的排除清单也写得更明确。这些变化已同步到 THIRD_PARTY.md 和 `licenses/lemo-opuscar-2.0.txt`。
+- **新增** `core/tts/KOKORO-SOURCES.md` 和 Apache-2.0 许可文本：Kokoro 模型与音色属于第三方 Apache-2.0 文件，不受任何 Lemo 许可覆盖。外置 `voice` 包换成 `voice-2.tar`，七个外置包合计 1,787,781,120 字节。
+- **CREDITS 修订**：brick-toy、paper-popup、watercolor 补了音乐来源链接；instruction-manual 的钢琴改记为 Salamander Grand Piano（CC BY 3.0）；newsreel 的 Ford 档案影片注明部分可能仍有承包商限制；manga-panels 和 text-flash-cuts 说明了“不复用示例图片”是风格规则而非许可条款。
+- 其余是 README 致谢卡片、20,000 星致谢影片海报和图库生成脚本的小改动，不影响制作流程。

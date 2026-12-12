@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "source": "lemo-opuscar",
-  "sourceCommit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
+  "sourceCommit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
   "statusDefinitions": {
     "reference": "No legacy preset; complete native style source and tools are bundled.",
     "integrated": "Legacy reusable preset available in addition to full native source; not an artistic quality certification.",

@@ -2,13 +2,13 @@
   "schemaVersion": 2,
   "source": {
     "repository": "https://github.com/lemomo-ai/lemo-opuscar",
-    "commit": "00a7f9ec99c8686265a8ca4ed9a3fdaaf27ea6f4",
-    "totalFiles": 3942,
-    "totalBytes": 142508570
+    "commit": "439b98af08b04400f8fd8a8dd19cd773c0c96532",
+    "totalFiles": 3950,
+    "totalBytes": 142713610
   },
   "scope": "Production source, guides, demos, visual references, assets and validation tools. Unused upstream host packaging and publishing are excluded.",
   "pathChanges": "6 .gitignore files are stored as .gitignore.upstream; retained file contents are byte-identical.",
-  "totalBytes": 142318570,
+  "totalBytes": 142523565,
   "files": [
     {
       "sourcePath": ".gitattributes",
@@ -37,8 +37,8 @@
     {
       "sourcePath": "LICENSE",
       "path": "LICENSE",
-      "bytes": 6692,
-      "sha256": "aee72797af4389583c0f531f7fc89c87c87cb939bdba43d888926dd8aaea8d26"
+      "bytes": 8317,
+      "sha256": "07768caf240de25886f48e8053e384f2a7db40f331138671883d7b65f6758da7"
     },
     {
       "sourcePath": "LICENSES/CC-BY-2.0.txt",
@@ -79,8 +79,8 @@
     {
       "sourcePath": "LICENSES/LicenseRef-Clawd.txt",
       "path": "LICENSES/LicenseRef-Clawd.txt",
-      "bytes": 921,
-      "sha256": "a95554ee6f523a6fb8383f887053d18f183c8173a9f9d9cf817ea0581a8e2df6"
+      "bytes": 926,
+      "sha256": "a1870ab3824be60350ce2b7d504c4822fc7204db55ffe7f37b38942fd428a318"
     },
     {
       "sourcePath": "LICENSES/LicenseRef-IBTrACS.txt",
@@ -97,8 +97,8 @@
     {
       "sourcePath": "LICENSES/LicenseRef-ThirdPartyMarks.txt",
       "path": "LICENSES/LicenseRef-ThirdPartyMarks.txt",
-      "bytes": 958,
-      "sha256": "a02048e5dfcda291b408332135aacf568fe95b63eb859d318eed1e24298043c9"
+      "bytes": 963,
+      "sha256": "478a984b2f260495d6bf33aa49499609f3983dfc63f0889b00a229634d869294"
     },
     {
       "sourcePath": "LICENSES/MIT.txt",
@@ -133,20 +133,20 @@
     {
       "sourcePath": "README.md",
       "path": "README.md",
-      "bytes": 98572,
-      "sha256": "b5ee712ee73c8045ed83989039df13d2a37f421c9c0916cab9e2fff0331d84a5"
+      "bytes": 100080,
+      "sha256": "66d5470cc2f02ff70e56fc9add8ab53572970c5165ad7f8efbdd3a779c966b7c"
     },
     {
       "sourcePath": "README.zh-CN.md",
       "path": "README.zh-CN.md",
-      "bytes": 99248,
-      "sha256": "2ff2f108fb097d8d3a9d8202a0063cf0900e5538e150beefe852fbefb054f59b"
+      "bytes": 100581,
+      "sha256": "e31239d74d081c3ff630dcab32fca84853f0d0d775580b0930e876f01abf2a67"
     },
     {
       "sourcePath": "REUSE.toml",
       "path": "REUSE.toml",
-      "bytes": 22560,
-      "sha256": "bec581527f3021773990b5733de8a5519d10e529b31fef3ba175e950bbcd349c"
+      "bytes": 23080,
+      "sha256": "2d31200b27558c5b3be4dda62dea25175e71444470d7d4cf1bf553217caa2cfd"
     },
     {
       "sourcePath": "TECHNIQUE.md",
@@ -417,6 +417,18 @@
       "path": "core/three/post.js",
       "bytes": 6482,
       "sha256": "531c3eca482dadeac5dc5255449aaaf52d69fc755b1c27f1ad3207590a546750"
+    },
+    {
+      "sourcePath": "core/tts/KOKORO-SOURCES.md",
+      "path": "core/tts/KOKORO-SOURCES.md",
+      "bytes": 697,
+      "sha256": "d1bc48de5696f12761e21e3ea0cfbee5cfb8d8525e4ce3202d76017f45c7e700"
+    },
+    {
+      "sourcePath": "core/tts/LICENSE-Apache-2.0.txt",
+      "path": "core/tts/LICENSE-Apache-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
       "sourcePath": "core/tts/asr_check.py",
@@ -3463,8 +3475,8 @@
     {
       "sourcePath": "docs/readme/manifest.json",
       "path": "docs/readme/manifest.json",
-      "bytes": 50097,
-      "sha256": "ed6e01e2b8369f6cdd93a6e420a2aef76575bcb55ea2fdd36887988bf4ade15a"
+      "bytes": 50488,
+      "sha256": "4c4463a0705d6c3b1fb419f82ebdc9a064c1adb477b17cae7e18af30f1e9f419"
     },
     {
       "sourcePath": "docs/readme/opuscar98-en-dark.webp",
@@ -3853,152 +3865,182 @@
     {
       "sourcePath": "docs/readme/thanks/stars2000-en-dark.webp",
       "path": "docs/readme/thanks/stars2000-en-dark.webp",
-      "bytes": 1728,
-      "sha256": "1c5f0beb49a36bea49e6140cfe3197a8140ad96f85c2832cc9ac9157a57b0283"
+      "bytes": 1758,
+      "sha256": "2811087b8d78ed55a438a269f9fb5249fd7a6cb1f893a2c8b8b63d587652e072"
     },
     {
       "sourcePath": "docs/readme/thanks/stars2000-en-light.webp",
       "path": "docs/readme/thanks/stars2000-en-light.webp",
-      "bytes": 1192,
-      "sha256": "506d4f9c29e9c024dbf9b7753398059b6ef28d8da9937d7433f92035a358e31c"
+      "bytes": 1182,
+      "sha256": "b45a595ab7da7f67d2d46d3da6a25fc32b63de3c750567ef4894a3b686a0b847"
     },
     {
       "sourcePath": "docs/readme/thanks/stars2000-poster.webp",
       "path": "docs/readme/thanks/stars2000-poster.webp",
-      "bytes": 1932,
-      "sha256": "29f07ef919324ac092d40157c3572f280e5b1045c878252e8c60cfa3e66f180d"
+      "bytes": 4666,
+      "sha256": "569971e916584c34e1c97fecee4d5d4f9be98b1df7ce1cab6c1e74ecd9fd3a45"
     },
     {
       "sourcePath": "docs/readme/thanks/stars2000-zh-dark.webp",
       "path": "docs/readme/thanks/stars2000-zh-dark.webp",
-      "bytes": 1288,
-      "sha256": "58571f5ce38a8d386b802d13d1f9611b72f0c79a88c8b7942772c9bfa4300bac"
+      "bytes": 1320,
+      "sha256": "505eca9237fefeee02eebf55338526d4021ed98e155b973c1d04f69f989be46b"
     },
     {
       "sourcePath": "docs/readme/thanks/stars2000-zh-light.webp",
       "path": "docs/readme/thanks/stars2000-zh-light.webp",
-      "bytes": 1014,
-      "sha256": "66340779364685160f0bcc926e85950eac643bb929ce3387600565c4f163107e"
+      "bytes": 1070,
+      "sha256": "17e4949a6f02b68e7523f7162dc64bffc56895c05a9f9824f654a63d23625c3b"
+    },
+    {
+      "sourcePath": "docs/readme/thanks/stars20000-en-dark.webp",
+      "path": "docs/readme/thanks/stars20000-en-dark.webp",
+      "bytes": 2604,
+      "sha256": "1fba9f95e74416a1d8ec7b93e56c62fdf55dd2ca1fa9ef9d9e77fdc4b0cfefbd"
+    },
+    {
+      "sourcePath": "docs/readme/thanks/stars20000-en-light.webp",
+      "path": "docs/readme/thanks/stars20000-en-light.webp",
+      "bytes": 1988,
+      "sha256": "8caa5be3ff93ff473317d0f0a5d96023b8770978bcbf42c195fc7cf34eb878fd"
+    },
+    {
+      "sourcePath": "docs/readme/thanks/stars20000-poster.webp",
+      "path": "docs/readme/thanks/stars20000-poster.webp",
+      "bytes": 12776,
+      "sha256": "fbc5079e730a7b5b6e0186e4ddd3bfda8f12ceb408d351ba294d3d98c350a53b"
+    },
+    {
+      "sourcePath": "docs/readme/thanks/stars20000-zh-dark.webp",
+      "path": "docs/readme/thanks/stars20000-zh-dark.webp",
+      "bytes": 1766,
+      "sha256": "589b47fb9f5e9667b251891ef06027f2af1f6489c10f556c9bfeffb132aefd93"
+    },
+    {
+      "sourcePath": "docs/readme/thanks/stars20000-zh-light.webp",
+      "path": "docs/readme/thanks/stars20000-zh-light.webp",
+      "bytes": 1442,
+      "sha256": "df044295d4c52b9f9d13a891ae13ccfa3671530bae654101d9c46c032bb49b68"
     },
     {
       "sourcePath": "docs/readme/thanks/stars300-en-dark.webp",
       "path": "docs/readme/thanks/stars300-en-dark.webp",
-      "bytes": 1914,
-      "sha256": "b4c8b2a190a11ff63dd5178dcf4018706561de9f67e34035b45b1fbe251ee3ee"
+      "bytes": 2012,
+      "sha256": "bc7fc71777f07bf0e8f7b450dbc2b271bb50431d1e9ec97bb54d350db115850b"
     },
     {
       "sourcePath": "docs/readme/thanks/stars300-en-light.webp",
       "path": "docs/readme/thanks/stars300-en-light.webp",
-      "bytes": 1396,
-      "sha256": "4a4f2201e37e63ad1d04264dcd1bd1780453831ebcceb71dfb4dd32d6d95ce71"
+      "bytes": 1498,
+      "sha256": "4361a80b6cd34d0b3cc7b8444ea8d9aefd806fbe52b65d91268a766bca6f0c96"
     },
     {
       "sourcePath": "docs/readme/thanks/stars300-poster.webp",
       "path": "docs/readme/thanks/stars300-poster.webp",
-      "bytes": 3764,
-      "sha256": "a1a01198cc9ec06db00302c98f2ced5b9340ff241e0bf5f03f6ad1479ae0051d"
+      "bytes": 7932,
+      "sha256": "4ad6e806a8500441c2723151ccecb3043985bbfa3eb5fe47ba31f30697f6c6f0"
     },
     {
       "sourcePath": "docs/readme/thanks/stars300-zh-dark.webp",
       "path": "docs/readme/thanks/stars300-zh-dark.webp",
-      "bytes": 1196,
-      "sha256": "492ecdd5193bbc799c96f3fb5c699c0b2163b187a51c4e73306dd8a399a28fca"
+      "bytes": 1212,
+      "sha256": "790ba6b59482ad580e5b3af6c0f6d63708b8605f72cd2f1239ce8f007ab0a786"
     },
     {
       "sourcePath": "docs/readme/thanks/stars300-zh-light.webp",
       "path": "docs/readme/thanks/stars300-zh-light.webp",
-      "bytes": 998,
-      "sha256": "29caf6f5112a2c09768c0acfb8919cd3794500524370668f5de4abcda8fabe14"
+      "bytes": 1024,
+      "sha256": "887fffc282571544bf6634692673afbadf2486bacc91487d59550fe23d6c7ab8"
     },
     {
       "sourcePath": "docs/readme/thanks/stars3000-en-dark.webp",
       "path": "docs/readme/thanks/stars3000-en-dark.webp",
-      "bytes": 1858,
-      "sha256": "68e3da57c23adc2b4cbcd93f7fb7cce838c825133ffd52a960075a19a7a954b5"
+      "bytes": 1912,
+      "sha256": "9112c1bda15a07fcb6e3c40985e1900dc01fbfd057633718350b283e070a76cc"
     },
     {
       "sourcePath": "docs/readme/thanks/stars3000-en-light.webp",
       "path": "docs/readme/thanks/stars3000-en-light.webp",
-      "bytes": 1344,
-      "sha256": "42055d612ece50d9f8139b76d42620a16abacdbe7025b7b3122031184633d48e"
+      "bytes": 1378,
+      "sha256": "01fd67aa064226e5d1fd858ffadc13010170c627a9d763f5dae7bbde5c84d40b"
     },
     {
       "sourcePath": "docs/readme/thanks/stars3000-poster.webp",
       "path": "docs/readme/thanks/stars3000-poster.webp",
-      "bytes": 3664,
-      "sha256": "af14bf3db644f15fd8a5c94616f7fac14f701d5788235b97a99a0d946f4f2f7a"
+      "bytes": 8044,
+      "sha256": "1d8426c6a93e71888234be31f62e29f4d035c4f20280a657f675224360e9ad0d"
     },
     {
       "sourcePath": "docs/readme/thanks/stars3000-zh-dark.webp",
       "path": "docs/readme/thanks/stars3000-zh-dark.webp",
-      "bytes": 1398,
-      "sha256": "e000f7de7ba39b65bf11566889cc8dd90ad22bd9edb19b76329c5d6c89fc1a5d"
+      "bytes": 1498,
+      "sha256": "8d72fa7612006c64b462a01f85391810d3067a85a4cb52c8bc460d19668fe7e2"
     },
     {
       "sourcePath": "docs/readme/thanks/stars3000-zh-light.webp",
       "path": "docs/readme/thanks/stars3000-zh-light.webp",
-      "bytes": 1148,
-      "sha256": "63868c35cdfd97a21c84cb97c5764c70094b6d772057a734c6362af58c0044d7"
+      "bytes": 1146,
+      "sha256": "ab8735a00128dfc124e9f988444d713fb74e7a2dd9349f51cf967b87d0a7868a"
     },
     {
       "sourcePath": "docs/readme/thanks/stars6000-en-dark.webp",
       "path": "docs/readme/thanks/stars6000-en-dark.webp",
-      "bytes": 1758,
-      "sha256": "85acaa960ee10d26025b27fe8cf8eeeff5d6942525e0540c93700f77a065fca0"
+      "bytes": 1812,
+      "sha256": "11b0f2e9d1f10f05cd16c853659f510b938acab841febcb3ee88015b88c19016"
     },
     {
       "sourcePath": "docs/readme/thanks/stars6000-en-light.webp",
       "path": "docs/readme/thanks/stars6000-en-light.webp",
-      "bytes": 1206,
-      "sha256": "d8d451a98da6e04cfd875575b089f317ff67b9a0bf9d268f34241ee8c70e54da"
+      "bytes": 1236,
+      "sha256": "fa3bce29b79ef44c32d7e207c10b9e13f54c4e5aade1fff6c3965d0c50d772c2"
     },
     {
       "sourcePath": "docs/readme/thanks/stars6000-poster.webp",
       "path": "docs/readme/thanks/stars6000-poster.webp",
-      "bytes": 3234,
-      "sha256": "ab4676d2cb84a6419cc2b13f911535568048bb81afe39df6aac3a7a3592aae4a"
+      "bytes": 7196,
+      "sha256": "8e1759d85640ed7793ff6cec60563536b75b5d94f3d2b2aaab988357ed753729"
     },
     {
       "sourcePath": "docs/readme/thanks/stars6000-zh-dark.webp",
       "path": "docs/readme/thanks/stars6000-zh-dark.webp",
-      "bytes": 1376,
-      "sha256": "3b354156808fe22c39756224d74767da226f876fda91978ce25e3c293f32f3a6"
+      "bytes": 1486,
+      "sha256": "b15ed584cfe2c3da1991a09f180fc66ee4115eeef66e0da5f8634debcf61651b"
     },
     {
       "sourcePath": "docs/readme/thanks/stars6000-zh-light.webp",
       "path": "docs/readme/thanks/stars6000-zh-light.webp",
-      "bytes": 1132,
-      "sha256": "6c5e34cee090d9b213e8c7b4c49f75afd66fbbdd9c06d639f0c6711c731a6384"
+      "bytes": 1184,
+      "sha256": "1cc679390d3319bf11f8eb0d41d3cf0e52cf03f6264a34b5b25283ff3badc92c"
     },
     {
       "sourcePath": "docs/readme/thanks/stars800-en-dark.webp",
       "path": "docs/readme/thanks/stars800-en-dark.webp",
-      "bytes": 1836,
-      "sha256": "e6bd9acd87d2ce68246aceff77fac8b6d81436bf69ccb5509d54e16e86b8c9cf"
+      "bytes": 1892,
+      "sha256": "f5721a7ff4d27c141c5ecdd3f9f094c222bdd4dc31a7f3a2e059a858d8fb6118"
     },
     {
       "sourcePath": "docs/readme/thanks/stars800-en-light.webp",
       "path": "docs/readme/thanks/stars800-en-light.webp",
-      "bytes": 1328,
-      "sha256": "70279a0f783681f7196c7a6aaf9b5fb104de27486f37e295790dc587477d41b7"
+      "bytes": 1386,
+      "sha256": "7b12bf4715b3ea19c4401bf86c9162270a8b7328ec4cb25c375b45c3fbaee0dd"
     },
     {
       "sourcePath": "docs/readme/thanks/stars800-poster.webp",
       "path": "docs/readme/thanks/stars800-poster.webp",
-      "bytes": 2712,
-      "sha256": "41591e24cc5bd56c2bfb0388ead45165315cf648892f1604228cfc8630d6984e"
+      "bytes": 5076,
+      "sha256": "b72d476049132d3857a7dffb5a02681667d288fd130c6de912bda7beb19778f3"
     },
     {
       "sourcePath": "docs/readme/thanks/stars800-zh-dark.webp",
       "path": "docs/readme/thanks/stars800-zh-dark.webp",
-      "bytes": 1138,
-      "sha256": "7e3a7ccdcd278f41570f8c094e7a5a4ea7f8fd5f4165d3e0ed1bfa5b6a93f226"
+      "bytes": 1126,
+      "sha256": "5e21e464856b69d667ca987f1044c19180fc9f28c9476f93c3dae5df356f6665"
     },
     {
       "sourcePath": "docs/readme/thanks/stars800-zh-light.webp",
       "path": "docs/readme/thanks/stars800-zh-light.webp",
-      "bytes": 902,
-      "sha256": "f94ee5b30efc5f3924290122bc8324690803766570d9adef2f781c2d4f8e606c"
+      "bytes": 934,
+      "sha256": "0c19a8e2b6bf5d05189379e3762b2ff8a232c4c28219a58972bb5f9b4b0bbb21"
     },
     {
       "sourcePath": "docs/social.jpg",
@@ -4087,14 +4129,14 @@
     {
       "sourcePath": "styleboard/art/readme.json",
       "path": "styleboard/art/readme.json",
-      "bytes": 467,
-      "sha256": "90ac283447bac241b90402acce81abb5a06d99e2dd414023901beed0d18176d1"
+      "bytes": 532,
+      "sha256": "73bf5e38acbf358839bc5507c96211c9e293c898d16424dd8eda8e713138d41b"
     },
     {
       "sourcePath": "styleboard/art/readme.mjs",
       "path": "styleboard/art/readme.mjs",
-      "bytes": 38863,
-      "sha256": "de8fea1180704acb2be1f469076e736a4de830f75077ca840f3bc336e47651b9"
+      "bytes": 38893,
+      "sha256": "3a37297f44d2ed2f3e2724f13346e4b4851f30bff608c0906cd9675bbb3fae9e"
     },
     {
       "sourcePath": "styleboard/assets/app.css",
@@ -4165,8 +4207,8 @@
     {
       "sourcePath": "styleboard/build.py",
       "path": "styleboard/build.py",
-      "bytes": 16202,
-      "sha256": "54e76f39b50191e475d87060e073c85fd4aeffcfe2de5ad5203a2df74db2bfbe"
+      "bytes": 16331,
+      "sha256": "514fb443e1c54d894d83c8d2f7654137685ffacf944f2b4da067de1726cc3d6b"
     },
     {
       "sourcePath": "styleboard/catalog.json",
@@ -4225,8 +4267,8 @@
     {
       "sourcePath": "styleboard/gallery.py",
       "path": "styleboard/gallery.py",
-      "bytes": 19398,
-      "sha256": "fceef6d0217d3baf10760e1f77728e83facc8cec4e65817873cf4385ddee059b"
+      "bytes": 20213,
+      "sha256": "27c5695ccff98e54fdbd472703d48be704198c10c841e2db6ee03e06fbdca78c"
     },
     {
       "sourcePath": "styleboard/home.py",
@@ -5369,6 +5411,12 @@
       "sha256": "a21c8caed0998ae462c3dd7454eac0873ad693b72f74814b169ad7de9ebd5482"
     },
     {
+      "sourcePath": "styleboard/img/thanks/stars20000.jpg",
+      "path": "styleboard/img/thanks/stars20000.jpg",
+      "bytes": 146047,
+      "sha256": "3aa80045f8004f7f68041166b3d3a528fe354850a6bf6d2020049331bc07a14d"
+    },
+    {
       "sourcePath": "styleboard/img/thanks/stars300.jpg",
       "path": "styleboard/img/thanks/stars300.jpg",
       "bytes": 61453,
@@ -5467,8 +5515,8 @@
     {
       "sourcePath": "styleboard/media.py",
       "path": "styleboard/media.py",
-      "bytes": 25630,
-      "sha256": "de7e649e2de9c9e48f0956fa8208aae87a2821bbcbde49e5d94af82a71b286f6"
+      "bytes": 25644,
+      "sha256": "01938b2745b002ed460634d179694b5421eb02341fd080560b03cbcb2f6d2ae8"
     },
     {
       "sourcePath": "styleboard/opuscar98_styles.json",
@@ -5479,8 +5527,8 @@
     {
       "sourcePath": "styleboard/pages.py",
       "path": "styleboard/pages.py",
-      "bytes": 68978,
-      "sha256": "6db59c72b9cbe1197f868664c59b6550ff13ce5aea9b4921176dbd2641da93f7"
+      "bytes": 68869,
+      "sha256": "5d18883e3d99056a1ae9fea290a7399c42a56a460bc6870ed5b974ca55f026cd"
     },
     {
       "sourcePath": "styleboard/serve.py",
@@ -6787,8 +6835,8 @@
     {
       "sourcePath": "styles/brick-toy/demo/CREDITS",
       "path": "styles/brick-toy/demo/CREDITS",
-      "bytes": 1027,
-      "sha256": "d4fd9a9ed33203c63216e187bd2c1a6d449f2010ad9d5b098c771b5e2573d5da"
+      "bytes": 1198,
+      "sha256": "b973bb1d85eeb9338c03f30998a9270211032c384cbbe8f5bc9b9a2564d88c74"
     },
     {
       "sourcePath": "styles/brick-toy/demo/actors.js",
@@ -12499,8 +12547,8 @@
     {
       "sourcePath": "styles/instruction-manual/demo/CREDITS",
       "path": "styles/instruction-manual/demo/CREDITS",
-      "bytes": 2123,
-      "sha256": "be36b5a5315c67e3197a97092e3a430d1df88e8fb3975caeeea6c895d2010aef"
+      "bytes": 2321,
+      "sha256": "fe14ac5f9dd347d40ad5bc8836846df72221aa8026af56292bf1d29af32d3cae"
     },
     {
       "sourcePath": "styles/instruction-manual/demo/build.sh",
@@ -13939,8 +13987,8 @@
     {
       "sourcePath": "styles/manga-panels/demo/CREDITS",
       "path": "styles/manga-panels/demo/CREDITS",
-      "bytes": 2491,
-      "sha256": "9a4e59555cf1afe77a445d2e66e8f1bcc9f452a8e88572087f06c5ab13ac1f7e"
+      "bytes": 2600,
+      "sha256": "3f3b6f1755e3cced26c45d74a4148549127874f30ad43048ecb294d934bc84c8"
     },
     {
       "sourcePath": "styles/manga-panels/demo/beats.json",
@@ -15667,8 +15715,8 @@
     {
       "sourcePath": "styles/newsreel/demo/CREDITS",
       "path": "styles/newsreel/demo/CREDITS",
-      "bytes": 3342,
-      "sha256": "9bfaaf3751d42414c383c733105be5b83927d2c751bc1b7d860fffa2b6b530e3"
+      "bytes": 3431,
+      "sha256": "0d66777f3967b53a75078a288a2d0e8bca6ccbf535873db790b237763d1623f1"
     },
     {
       "sourcePath": "styles/newsreel/demo/FACTS.md",
@@ -15679,14 +15727,14 @@
     {
       "sourcePath": "styles/newsreel/demo/SOURCES.jsonl",
       "path": "styles/newsreel/demo/SOURCES.jsonl",
-      "bytes": 14845,
-      "sha256": "2064730bae0f04a6807a03a3f9a2c1522c13c471ed3b084864d9ef7470344be2"
+      "bytes": 14813,
+      "sha256": "a95e5d34a7567a41f226128fb12d180069f22c21022e8b199abc6edd338f4b6c"
     },
     {
       "sourcePath": "styles/newsreel/demo/SOURCES.md",
       "path": "styles/newsreel/demo/SOURCES.md",
-      "bytes": 7937,
-      "sha256": "7cf7106b9f0e3adf83d70d39bd33d6cb8a2d7ad02d65e60ff686905d5d559b32"
+      "bytes": 7894,
+      "sha256": "f2ba42f6ee0f500a7478abc88460caff79749b731f8c0854e7d46fe3b924a527"
     },
     {
       "sourcePath": "styles/newsreel/demo/audio/mix.py",
@@ -16543,8 +16591,8 @@
     {
       "sourcePath": "styles/paper-popup/demo/CREDITS",
       "path": "styles/paper-popup/demo/CREDITS",
-      "bytes": 2971,
-      "sha256": "1cf2903de0aa59bb159176a7d800ee38925755ebe39687a3b33d515759842ac0"
+      "bytes": 3151,
+      "sha256": "c9f1f9eead6bea8169989d10d998738a97a1afc37646eb996e5e4f925899521a"
     },
     {
       "sourcePath": "styles/paper-popup/demo/actors.js",
@@ -21421,8 +21469,8 @@
     {
       "sourcePath": "styles/text-flash-cuts/demo/CREDITS",
       "path": "styles/text-flash-cuts/demo/CREDITS",
-      "bytes": 2014,
-      "sha256": "2fbe9da46958ee387f96c6eb8a51296131fdfda8472cab10c91f2bcbd64cc6d4"
+      "bytes": 2132,
+      "sha256": "cc743fd05025ee9954a35ee98c529367b4c4263e45bb54e33404285556f6eb18"
     },
     {
       "sourcePath": "styles/text-flash-cuts/demo/assets/char.json",
@@ -22645,8 +22693,8 @@
     {
       "sourcePath": "styles/watercolor/demo/CREDITS",
       "path": "styles/watercolor/demo/CREDITS",
-      "bytes": 2561,
-      "sha256": "1c70a19ed4c5b00f04efbe5e2df4fd16520fae4d1546bb411f3de9dff2bd37d9"
+      "bytes": 2565,
+      "sha256": "3ca02f08433fc5b02e7b1587f8eb406c7258275419fff2799dacaffafffeddf7"
     },
     {
       "sourcePath": "styles/watercolor/demo/FACTS.md",
@@ -23527,8 +23575,8 @@
     {
       "sourcePath": "tools/assets.json",
       "path": "tools/assets.json",
-      "bytes": 1220,
-      "sha256": "a03a688203dbce22968f2a4b54dc9e19b7014051929084e2a7f6adebd2bd7240"
+      "bytes": 1222,
+      "sha256": "ab7b0627cc616c679d75321ab2d7582592563013579e80b229ab29b3ebc09fd3"
     },
     {
       "sourcePath": "tools/fetch.sh",
@@ -23539,8 +23587,8 @@
     {
       "sourcePath": "tools/release.py",
       "path": "tools/release.py",
-      "bytes": 26053,
-      "sha256": "d80103d3f18a0e2740e7f04b759cf1deab889e114a369a47c0a179c31dd188a0"
+      "bytes": 26719,
+      "sha256": "b4c5f00c50f8f69f01db764950578737f0263223de2ebaa2bcaf9c5a4e8740e9"
     }
   ],
   "excluded": [
@@ -23575,8 +23623,8 @@
     {
       "sourcePath": ".github/workflows/pages.yml",
       "path": ".github/workflows/pages.yml",
-      "bytes": 5417,
-      "sha256": "d5d60309bcbd5c20bba00561b40de45bc495a1146a4c84149e9963d285859468",
+      "bytes": 5428,
+      "sha256": "e0cdbec511c0bd9305e0c0da2f01e0baeb3b0808945410c496f2da53850229b5",
       "reason": "Unused upstream host packaging or publishing; all-about-arts has its own installation and entry point."
     },
     {
@@ -23659,8 +23707,8 @@
     {
       "sourcePath": "tools/films_repo.sh",
       "path": "tools/films_repo.sh",
-      "bytes": 10036,
-      "sha256": "01b8135cc170fd773eb073bccf0af8f4e26bc5edce9bdd16065edeb491caafae",
+      "bytes": 10070,
+      "sha256": "4bd8b314cde867154d7d564a770084bab50fbc11f91aec3aa74d67dcf7a8a772",
       "reason": "Unused upstream host packaging or publishing; all-about-arts has its own installation and entry point."
     },
     {
